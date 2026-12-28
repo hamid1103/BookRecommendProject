@@ -1,6 +1,6 @@
 # Book Recommendations with Bag of Words
 
-The Bag of Words matrix `XTokens` (built in `Leesmaterial.ipynb`) has one row per book and one column per word, so every book is a vector of word counts. To recommend books, we find the books whose vectors are closest to a starting book or student. This is **content-based filtering**, and we measure "closest" with **cosine similarity**.
+The Bag of Words matrix `XTokens` (built in `../../Leesmaterial.ipynb`) has one row per book and one column per word, so every book is a vector of word counts. To recommend books, we find the books whose vectors are closest to a starting book or student. This is **content-based filtering**, and we measure "closest" with **cosine similarity**.
 
 Cosine similarity ignores how long a text is, so a book with a long description isn't automatically "more similar" to everything else.
 

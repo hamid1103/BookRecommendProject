@@ -1,4 +1,4 @@
-# Feedback TODO — `LeesmaterialFEEDBACKVANILIAS.ipynb`
+# Feedback TODO — `../Notebooks`
 
 Docentfeedback uit het notebook, omgezet naar een checklist. Secties volgen de volgorde van het notebook (celnummer tussen haakjes).
 
