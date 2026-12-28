@@ -1,3 +1,4 @@
 .idea/SchoolBoekenRecommendation.iml
 .idea/SchoolBoekenRecommendation.iml
 __pycache__/
+.env
